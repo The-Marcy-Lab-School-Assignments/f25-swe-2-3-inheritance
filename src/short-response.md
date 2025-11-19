@@ -17,6 +17,8 @@ In your own words, define what **inheritance** is in object-oriented programming
 
 ---
 
+**Inheritance** is one of the 4 pillars of object oriented programming in javascript. The purpose of Inheritance is to share behaviors (such as methods or properties) between different classes in order to reduce repetition in your code. With Inheritance, you'd no longer have to define the same things you already had in your code and you could instead reference that one method or property that'd already been defined previously using inheritance
+
 ## Prompt 2
 
 Consider these classes:
@@ -38,6 +40,8 @@ const rex = new Puppy();
 ```
 
 Explain what happens when `rex.eat()` is invoked. In your answer, describe the role of **inheritance** and the **prototype chain**.
+
+
 
 ## Response 3
 
